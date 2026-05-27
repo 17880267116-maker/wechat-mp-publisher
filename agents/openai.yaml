@@ -1,0 +1,3 @@
+display_name: 微信公众号排版发布
+short_description: 把文案排成公众号 HTML，并保守上传到草稿箱。
+default_prompt: 请把下面这篇文案排版为公众号文章，并先以 dry-run 或草稿箱模式处理，不要直接发布。
